@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "jei_recipebook_sync",
+  "version": "${version}",
+  "name": "JEI RecipeBook Sync",
+  "description": "Syncs server-sent Recipe Book entries and Stonecutter recipes (including custom-component items) into JEI on Minecraft 26.2, and backports the JEI #4599 chat click fix.",
+  "authors": [
+    "UMP40"
+  ],
+  "contact": {
+    "homepage": "https://github.com/UMP40/jei-recipebook-sync",
+    "sources": "https://github.com/UMP40/jei-recipebook-sync",
+    "issues": "https://github.com/UMP40/jei-recipebook-sync/issues"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/jei_recipebook_sync/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.jeirecipebooksync.JeiRecipeBookSyncClient"
+    ],
+    "jei_mod_plugin": [
+      "io.github.jeirecipebooksync.jei.RecipeBookJeiPlugin"
+    ]
+  },
+  "mixins": [
+    "jei_recipebook_sync.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "jei": ">=30.0.0"
+  }
+}
